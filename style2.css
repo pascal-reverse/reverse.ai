@@ -1,0 +1,60 @@
+h1 {
+	display: flex;
+	align-self: center;
+	gap: 10px;
+}
+nav {
+	align-items: center;
+	width: 100p;
+}
+body {
+	background-color: #lightgrey;
+	color: #00ff41;
+	justify-items: center;	
+	margin: 0 auto;
+	padding: 20px;
+	max-width: 900px;
+	line-height: 1.6;
+	font-size: ;
+}
+a {
+	cursor: pointer;
+	color: #00ff41;
+	display: flex;
+	transition: all 0.2s ease-in-out;
+	font-size: 20px;
+	font-weight: 600;
+	font-family: 'inter', sans-serif;
+	list-style: none;
+	gap: 30px;
+}
+
+/* The Login Button */
+.login-btn {
+	position: absolute;
+  right: 20px; 
+  background-color: #006837; /* Forest green */
+  color: white;
+border: none;
+  padding: 12px 24px;
+  border-radius: 8px; /* Rounded corners */
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-btn:hover {
+  background-color: #00ff41; /* Darkens slightly on hover */
+}
+
+
+/* 2. The Hamburger Icon */
+.navbar{
+  position: absolute;      /* This "lifts" it so it doesn't push other items */
+  left: 20px;              /* Moves it to the far left */
+  transform: translateY(-50%); /* Fine-tunes the vertical center */
+}
+
+
+

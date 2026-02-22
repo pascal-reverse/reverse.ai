@@ -1,0 +1,16 @@
+h1 {
+	display: flex;
+	align-self: center;
+	gap: 10px;
+}
+nav {
+	align-items: center;
+	width: 100p;
+}
+.button {
+	cursor: pointer;
+}
+body {
+	background-color: lightgreen;
+	margin: 0;
+}
